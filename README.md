@@ -62,9 +62,9 @@ Test chỉ dùng dữ liệu giả: tự sinh CA và chữ ký trong lúc chạy
 
 Tool miễn phí. Nếu thấy hữu ích, bạn có thể ủng hộ tác giả bằng cách quét mã dưới đây bằng app ngân hàng bất kỳ.
 
-<img src=".github/donate-vietqr.svg" alt="VietQR Techcombank 886786 LUU TU LONG" width="240">
+<img src=".github/donate-vietqr.svg" alt="VietQR Techcombank 8867866786 LUU TU LONG" width="240">
 
-Techcombank · STK **886786** · LUU TU LONG
+Techcombank · STK **8867866786** · LUU TU LONG
 
 ## Giấy phép
 
