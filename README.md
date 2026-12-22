@@ -58,6 +58,14 @@ uv run --script test_gdtview.py
 
 Test chỉ dùng dữ liệu giả: tự sinh CA và chữ ký trong lúc chạy. Không commit hồ sơ thuế thật. `.gitignore` đã chặn `*.xml` và `*.html`.
 
+## Ủng hộ
+
+Tool miễn phí. Nếu thấy hữu ích, bạn có thể ủng hộ tác giả bằng cách quét mã dưới đây bằng app ngân hàng bất kỳ.
+
+<img src=".github/donate-vietqr.svg" alt="VietQR Techcombank 886786 LUU TU LONG" width="240">
+
+Techcombank · STK **886786** · LUU TU LONG
+
 ## Giấy phép
 
 MIT
