@@ -1,0 +1,5 @@
+# Không bao giờ commit hồ sơ thuế thật
+*.xml
+*.html
+__pycache__/
+.venv/
